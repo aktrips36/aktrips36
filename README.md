@@ -3,11 +3,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Hi%2C%20I'm%20Anant%20👋&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=twinkling" />
 </p>
 
-<!-- ⌨️ Typing animation -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F75C7E&center=true&vCenter=true&width=650&lines=AI%2FML+Engineer+🧠;Full-Stack+Developer+🌐;Building+LLM+Agents+%26+RAG+Systems+🤖;React+%7C+Next.js+%7C+Node.js+%7C+Go+⚡" />
-</p>
-
 <p align="center">
   📍 <b>Delhi, India</b> &nbsp;•&nbsp; I build full-stack web apps with AI built in, from real-time MERN apps to local-LLM agents and RAG systems.
 </p>
@@ -97,9 +92,6 @@ A full-stack online store with product listings, a cart and checkout.<br>
   <img src="https://leetcard.jacoblin.cool/ak_trips?theme=dark&font=Fira%20Code&ext=heatmap" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aktrips36&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
 
 <!-- 🌊 Footer wave -->
 <p align="center">
