@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Anant 👋
 
-<!--
-**aktrips36/aktrips36** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📍 Delhi, India
 
-Here are some ideas to get you started:
+I'm an **AI/ML engineer and full-stack developer**. I have deep expertise in machine learning, deep learning and large language models, and I build them into real products: agentic tools, RAG systems and full-stack web apps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 AI & Machine Learning
+- **Machine learning:** supervised and unsupervised learning, feature engineering, model evaluation and tuning
+- **Deep learning:** neural networks, CNNs, transformers
+- **LLMs & GenAI:** RAG pipelines, AI agents, prompt engineering, running local LLMs with Ollama
+- **Tools:** Python · PyTorch · TensorFlow · scikit-learn · Hugging Face · LangChain · NumPy · Pandas
+
+### 🔨 Featured projects
+- **Ai-agentic-whiteboard / sketch_Mind**: an AI whiteboard built with Next.js, Excalidraw and a local LLM
+- **Construction-RAG-Document-Copilot**: a local RAG assistant that analyzes construction contracts, specs, RFIs and drawing notes
+- **storage-manager**: a storage management app in TypeScript
+- **webP2P**: a peer-to-peer network app in Go
+- **chat_app_mern**: real-time chat built with MERN, Socket.io and JWT
+- **e_commerce_mern**: a full-stack e-commerce store
+- **Video-Tube**: a video platform backend
+
+### 🧰 Full-stack tech
+TypeScript · JavaScript · Go · React · Next.js · Node.js · Express · MongoDB · Socket.io
