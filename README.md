@@ -21,3 +21,9 @@ I'm an **AI/ML engineer and full-stack developer**. I have deep expertise in mac
 
 ### 🧰 Full-stack tech
 TypeScript · JavaScript · Go · React · Next.js · Node.js · Express · MongoDB · Socket.io
+
+
+### 📫 Reach me
+- 💼 LinkedIn: [linkedin.com/in/anant krishna](https://www.linkedin.com/in/anant-krishna-35a761287/)
+- 🧩 LeetCode: [leetcode.com/u/ak_trips](https://leetcode.com/u/ak_trips/)
+- ![LeetCode Stats](https://leetcard.jacoblin.cool/ak_trips?theme=dark&font=Fira%20Code&ext=heatmap)
